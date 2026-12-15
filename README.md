@@ -152,6 +152,16 @@ I'm interested in collaborative research, student development, and industry R&D 
 - 🔎 [Web of Science: O-7036-2015](https://www.webofscience.com/wos/author/record/O-7036-2015/)
 - ✉️ [sufril@usm.my](mailto:sufril@usm.my)
 
+### 📇 Contact
+
+| | |
+| --- | --- |
+| **Phone / WhatsApp** | [+60 11-3989 5265](tel:+601139895265) |
+| **Email** | [sufril@usm.my](mailto:sufril@usm.my) |
+| **Address** | School of Computer Sciences, Universiti Sains Malaysia, 11800 USM, Penang, Malaysia |
+| **CV** | [Download CV (PDF)](cv/Ahmad-Sufril-Azlan-Mohamed-CV.pdf) |
+| **vCard** | [**📇 Save my contact (vCard)**](https://drsufril.github.io/DrSufril/cv/sufril.vcf) · [raw file](cv/sufril.vcf) |
+
 *Research prototypes and archived implementations have different levels of completeness. Private project links require existing access; source code, datasets and additional media remain subject to their contributors’ sharing terms.*
 
 ---

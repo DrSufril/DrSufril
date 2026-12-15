@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Mohamed;Ahmad Sufril Azlan;;Assoc. Prof. Dr.;
+FN:Assoc. Prof. Dr. Ahmad Sufril Azlan Mohamed
+ORG:Universiti Sains Malaysia;School of Computer Sciences
+TITLE:Associate Professor of Computer Sciences
+TEL;TYPE=CELL,VOICE:+601139895265
+EMAIL;TYPE=WORK,INTERNET:sufril@usm.my
+ADR;TYPE=WORK:;School of Computer Sciences\, Universiti Sains Malaysia;;11800 USM;Penang;11800;Malaysia
+URL:https://github.com/DrSufril
+URL:https://experts.usm.my/cvitae/sufril
+NOTE:Computer vision\, deep learning and applied AI. ORCID 0000-0002-2838-0872
+END:VCARD
